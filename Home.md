@@ -5,7 +5,7 @@ NoDrop is a proofance collector proposed in paper [Auditing Frameworks Need Reso
 ## Getting Started
 - Getting Started - how to start using NoDrop right now.
 ## Overview
-- About NoDrop - Why we built it and what it can do.
+- [About NoDrop](https://github.com/PKU-ASAL/NoDrop/wiki/Nodrop-Overview)
 - About Chisels - Scripting on top of NoDrop.
 ## Setup
 - Install NoDrop
