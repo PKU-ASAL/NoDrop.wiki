@@ -1,0 +1,20 @@
+# Welcome to the NoDrop wiki!
+NoDrop is a proofance collector proposed in paper [Auditing Frameworks Need Resource Isolation: A Systematic Study on the Super Producer Threat to System Auditing and Its Mitigation](https://www.usenix.org/conference/usenixsecurity23/presentation/jiang-peng), presented at USENIX Security 2023.
+
+# NoDrop Documentation Wiki
+## Getting Started
+- Getting Started - how to start using NoDrop right now.
+## Overview
+- About NoDrop - Why we built it and what it can do.
+- About Chisels - Scripting on top of NoDrop.
+## Setup
+- Install NoDrop
+- Compile the Source Code
+## NoDrop Documentation
+- User Guide
+- Examples
+## Chisels Documentation
+- User Guide
+- How to Write a Chisel
+- Chisel API Reference Manual
+
