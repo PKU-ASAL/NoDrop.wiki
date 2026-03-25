@@ -1,6 +1,6 @@
 Welcome to **NoDrop**! Nodrop is a provenance collector which addresses the “data integrity vs. efficiency dilemma” without introducing significant extra overhead.If this is your first time trying to use NoDrop, then you've come to the right place.
 ## Install
-First, if you haven't already, you'll need to install sysdig.
+First, if you haven't already, you'll need to [install sysdig](https://github.com/PKU-ASAL/NoDrop/wiki/How-to-Install-NoDrop-from-the-Source-Code).
 ## Running NoDrop
 After installing NoDrop, you can start monitoring processes using the nodrop command-line interface.
 
