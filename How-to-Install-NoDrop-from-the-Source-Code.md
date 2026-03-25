@@ -22,8 +22,8 @@ NoDrop relies on Linux kernel tracepoints to capture system events.
 
 The following kernel options must be enabled (they are usually enabled in standard kernels):
 
-- CONFIG_TRACEPOINTS
-- CONFIG_HAVE_SYSCALL_TRACEPOINTS
+- `CONFIG_TRACEPOINTS`
+- `CONFIG_HAVE_SYSCALL_TRACEPOINTS`
 
 If you are using a custom-built kernel, please verify that these options are enabled.
 
