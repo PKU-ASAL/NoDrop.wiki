@@ -51,7 +51,8 @@ NoDrop provides a built-in function to store events in readable format: `evt.sav
 function on_event()
     evt.save()
     return true
-end```
+end
+```
 
 This will save events into .log files in the NoDrop storage directory.
 
@@ -66,5 +67,6 @@ function on_event()
     return true
 end
 ```
+
 This sends readable event data to the specified IP and port.
 
