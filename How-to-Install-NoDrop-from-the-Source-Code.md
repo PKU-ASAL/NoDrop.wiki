@@ -69,7 +69,7 @@ Explanation:
 
   Builds the user-space control utility used by the nodrop command.
 
-- `make install
+- `make install`
 
   Install `nodrop` command (`/usr/local/bin/nodrop`)
 
