@@ -31,6 +31,6 @@ This page only provides a brief overview of Chisels.
 
 To learn how to use and write Chisels, see:
 
-- Chisels User Guide
-- How to Write a Chisel
-- Chisel API Reference Manual
+- [Chisels User Guide](https://github.com/PKU-ASAL/NoDrop/wiki/Chisels-User-Guide)
+- [How to Write a Chisel](https://github.com/PKU-ASAL/NoDrop/wiki/Writing-a-NoDrop-Chisel,-a-Tutorial)
+- [Chisel API Reference Manual](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-Chisel-API-Reference-Manual)
