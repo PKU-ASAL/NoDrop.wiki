@@ -14,7 +14,8 @@ NoDrop is a proofance collector proposed in paper [Auditing Frameworks Need Reso
 - [User Guide](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-User-Guide)
 - Examples
 ## Chisels Documentation
-- User Guide
-- How to Write a Chisel
-- Chisel API Reference Manual
+- [User Guide](https://github.com/PKU-ASAL/NoDrop/wiki/Chisels-User-Guide)
+- [How to Write a Chisel](https://github.com/PKU-ASAL/NoDrop/wiki/Writing-a-NoDrop-Chisel,-a-Tutorial)
+- [Chisel API Reference Manual](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-Chisel-API-Reference-Manual)
+
 
