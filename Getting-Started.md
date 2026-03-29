@@ -35,4 +35,4 @@ Once NoDrop is running, you can:
 
 - Learn how to use NoDrop in the [User Guide](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-User-Guide)
 - Explore real-world usage examples
-- Write custom analysis scripts using Chisels
+- Write custom analysis scripts using [Chisels](https://github.com/PKU-ASAL/NoDrop/wiki/Chisels-User-Guide)
