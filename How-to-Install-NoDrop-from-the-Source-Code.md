@@ -57,6 +57,7 @@ cd build
 cmake ..
 make load
 make ctrl
+make install
 ```
 Explanation:
 
@@ -68,32 +69,10 @@ Explanation:
 
   Builds the user-space control utility used by the nodrop command.
 
-### Creating the nodrop Command
+- `make install
 
-Currently, NoDrop does not yet provide a make install target.
-Instead, you can create a simple wrapper command manually.
+  Install `nodrop` command (`/usr/local/bin/nodrop`)
 
-From the build directory, run:
-```shell
-cd build
-
-sudo tee /usr/local/bin/nodrop >/dev/null <<EOF
-#!/usr/bin/env bash
-set -euo pipefail
-
-CTRL_BIN="$(pwd)/scripts/ctrl/ctrl"
-
-if [[ ! -x "\$CTRL_BIN" ]]; then
-  echo "[nodrop] ctrl not found or not executable: \$CTRL_BIN" >&2
-  echo "[nodrop] Hint: run 'make ctrl' first." >&2
-  exit 1
-fi
-
-exec "\$CTRL_BIN" "\$@"
-EOF
-
-sudo chmod +x /usr/local/bin/nodrop
-```
 After this step, you can use the nodrop command system-wide.
 
 Example:
