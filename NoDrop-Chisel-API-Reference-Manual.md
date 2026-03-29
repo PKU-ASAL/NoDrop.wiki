@@ -48,7 +48,7 @@ Requests a field and returns a handle that can later be used with `evt.field(han
 
 Parameters:
 
-- `name`: field name as a string
+- `name`: field name as a string, see [supported-fields](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-Chisel-API-Reference-Manual#supported-fields) for more.
 
 Return value:
 
@@ -122,10 +122,6 @@ Returns the thread identifier associated with the event.
 Event argument by name.
 
 This field accesses a specific argument of the current event.
-
-Format:
-
-evt.arg.<name>
 
 Notes:
 
