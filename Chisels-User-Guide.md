@@ -67,7 +67,7 @@ After running the example, you can start writing your own Chisels.
 
 See the following documents for more details:
 
-- How to Write a Chisel
-- Chisel API Reference Manual
+- [How to Write a Chisel](https://github.com/PKU-ASAL/NoDrop/wiki/Writing-a-NoDrop-Chisel,-a-Tutorial)
+- [Chisel API Reference Manual](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-Chisel-API-Reference-Manual)
 
 These documents describe the Lua APIs and advanced usage of Chisels.
