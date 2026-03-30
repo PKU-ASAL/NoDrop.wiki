@@ -57,7 +57,7 @@ cd build
 cmake ..
 make load
 make ctrl
-make install
+sudo make install
 ```
 Explanation:
 
