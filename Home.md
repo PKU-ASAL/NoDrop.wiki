@@ -1,6 +1,6 @@
 # Welcome to the NoDrop wiki!
 NoDrop is a proofance collector proposed in paper [Auditing Frameworks Need Resource Isolation: A Systematic Study on the Super Producer Threat to System Auditing and Its Mitigation](https://www.usenix.org/conference/usenixsecurity23/presentation/jiang-peng), presented at USENIX Security 2023.
-
+And RT-NoDrop was proposed in paper [Predictable and Secure System Auditing for Real-Time Systems](https://ieeexplore.ieee.org/abstract/document/11315100)  at RTSS 2025.
 # NoDrop Documentation Wiki
 ## Getting Started
 - [Getting Started](https://github.com/PKU-ASAL/NoDrop/wiki/Getting-Started) - how to start using NoDrop right now.
