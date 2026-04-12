@@ -8,7 +8,7 @@ And RT-NoDrop was proposed in paper [Predictable and Secure System Auditing for 
 - [About NoDrop](https://github.com/PKU-ASAL/NoDrop/wiki/Nodrop-Overview)
 - [About Chisels](https://github.com/PKU-ASAL/NoDrop/wiki/Chisels-Overview) - Scripting on top of NoDrop.
 ## Setup
-- Install NoDrop
+- [Install NoDrop](https://github.com/PKU-ASAL/NoDrop/wiki/How-to-Install-NoDrop)
 - [Compile the Source Code](https://github.com/PKU-ASAL/NoDrop/wiki/How-to-Install-NoDrop-from-the-Source-Code)
 ## NoDrop Documentation
 - [User Guide](https://github.com/PKU-ASAL/NoDrop/wiki/NoDrop-User-Guide)
